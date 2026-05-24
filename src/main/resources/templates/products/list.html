@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html
+xmlns:th=
+"http://www.thymeleaf.org">
+<head><link rel="stylesheet"
+th:href="@{/css/style.css}"></head>
+<body>
+
+<h1>Products</h1>
+
+<a href="/products/form">
+
+Add Product
+
+</a>
+
+<table>
+
+<tr
+th:each=
+"p:${products}">
+
+<td
+th:text=
+"${p.name}">
+
+</td>
+
+<td
+th:text=
+"${p.price}">
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>
